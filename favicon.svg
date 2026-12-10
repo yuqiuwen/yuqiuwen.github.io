@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Yu.QW">
+  <!--
+    站点图标（favicon）的唯一源文件。改图标只改这里，然后用 README 里那条命令重新出图。
+
+    配色取自 assets/scss/custom.scss 的「1. 设计令牌」，不要在这里写别的颜色：
+      底 #0a0b0d  = 设计令牌 bg（冷调深黑，深色主题背景）
+      字 #38bdf8  = 设计令牌 accent（极地冰蓝，深色主题强调色）
+
+    形状：圆角方（rx 14 / 64 约 22%，与 iOS 图标比例接近）+ 几何 Y。
+    Y 是 logo 里 Yu.QW 的首字母 —— 只用单字母，因为 16x16 下两个字母必糊。
+
+    ⚠️ 笔画 9.5 是**为 16px 调的**，不是审美选择：7.5 时斜线在 16px 下只有 1.9px 宽，
+    抗锯齿会把两条臂糊成一片，远看像 T。代价是 256px 以上略粗，属于有意取舍。
+  -->
+  <rect width="64" height="64" rx="14" fill="#0a0b0d"/>
+  <g fill="none" stroke="#38bdf8" stroke-width="9.5" stroke-linecap="butt" stroke-linejoin="miter">
+    <!-- V 形：左上到顶点再到右上。miter 在顶点形成向下的尖角，被竖干盖住 -->
+    <path d="M12 11 L32 36 L52 11"/>
+    <!-- 竖干：顶端故意伸进 V 内部（y=26），避免 butt cap 与顶点之间出现 1px 缝 -->
+    <path d="M32 26 L32 56"/>
+  </g>
+</svg>
